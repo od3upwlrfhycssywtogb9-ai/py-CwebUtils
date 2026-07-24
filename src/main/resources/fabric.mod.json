@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "cwebplacement",
+  "version": "1.0.0",
+  "name": "Cweb Placement",
+  "description": "A variety of utilities involving cobwebs and hole fights.",
+  "authors": ["Neighborhood spider"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/cwebplacement/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.yourname.cwebplacement.CwebPlacement"
+    ]
+  },
+  "mixins": [
+    "cwebplacement.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": "*",
+    "minecraft": "~1.21.11",
+    "fabric-api": "*"
+  }
+}

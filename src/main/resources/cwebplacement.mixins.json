@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "com.yourname.cwebplacement.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ClientPlayerInteractionManagerMixin",
+    "ItemCooldownMixin",
+    "PlayerEntityMixin",
+    "WaterPlacementMixin",
+    "CobwebBlockMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
